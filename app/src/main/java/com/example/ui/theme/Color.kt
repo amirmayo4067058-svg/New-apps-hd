@@ -1,0 +1,26 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val SkyPrimary = Color(0xFF0E87CC)
+val SkyPrimaryDark = Color(0xFF0A5E91)
+val SkyContainer = Color(0xFFD5F0FF)
+val MintAccent = Color(0xFF1BB378)
+val MintBright = Color(0xFF43D695)
+val MintContainer = Color(0xFFD1FAE5)
+val SunnyGold = Color(0xFFFFB81C)
+val SunnyGoldDark = Color(0xFFD48700)
+val CoralPop = Color(0xFFFF6B57)
+val BerryPop = Color(0xFF9B5DE5)
+val CreamSurface = Color(0xFFFFFAF0)
+val CreamCard = Color(0xFFFFFDF7)
+val CreamBorder = Color(0xFFE7D8B9)
+val DeepInk = Color(0xFF183046)
+val SoftInk = Color(0xFF4F6B82)
+val DangerRed = Color(0xFFE53935)
+val BannerSurface = Color(0xFFFFFFFF)
+val BannerMuted = Color(0xFF5F6E7B)
+val BannerButton = Color(0xFF0F9D58)
+val AdPillBlue = Color(0xFF1E88E5)
+val DarkSurface = Color(0xFF112233)
+val DarkCard = Color(0xFF183046)

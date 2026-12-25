@@ -1,0 +1,6 @@
+{
+  "name": "Tidy Craft",
+  "description": "Original multi-task toy and gadget cleaning & restoration game with interactive scrubbing, washing, pumping, bolt repair, drying, polishing, tool skins, and test ads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
